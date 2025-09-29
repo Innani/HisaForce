@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey_light"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tablayout_dash"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_500"
+        app:tabTextColor="@color/grey_light1"
+        app:tabIndicatorColor="@android:color/white"
+        app:tabRippleColor="@android:color/white"
+        app:tabSelectedTextColor="@android:color/white"
+        app:tabTextAppearance="@style/MyCustomTextAppearance"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/kunjungan"/>
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/temuan"/>
+
+    </com.google.android.material.tabs.TabLayout>
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/pager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/tablayout_dash"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+<!--    <androidx.recyclerview.widget.RecyclerView-->
+<!--        android:id="@+id/rv_kunjungan"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="0dp"-->
+<!--        app:layout_constraintBottom_toTopOf="@id/btn_kirim"-->
+<!--        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/tablayout_dash"/>-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btn_kirim"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="84dp"-->
+<!--        android:layout_marginStart="4dp"-->
+<!--        android:layout_marginEnd="4dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintEnd_toStartOf="@id/btn_scan"-->
+<!--        android:textAllCaps="false"-->
+<!--        android:backgroundTint="@color/purple_700"-->
+<!--        android:text="@string/kirim_data"/>-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btn_scan"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="84dp"-->
+<!--        android:layout_marginEnd="4dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toEndOf="@id/btn_kirim"-->
+<!--        android:backgroundTint="@color/teal_200"-->
+<!--        android:textAllCaps="false"-->
+<!--        android:text="Scan QR"-->
+<!--        android:src="@drawable/ic_baseline_qr_code_scanner_24"/>-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

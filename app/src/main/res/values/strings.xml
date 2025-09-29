@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">HisaForce</string>
+    <string name="masukkan_nomor_whatsapp">Masukkan Nomor Whatsapp</string>
+    <string name="minta_otp">Minta OTP</string>
+
+    <string name="title_otp">Validasi OTP</string>
+    <string name="subtitle1_otp">Masukkan kode OTP yang telah dikirim ke nomor %s</string>
+    <string name="subtitle2_otp">Jika tidak mendapatkan kode OTP, silahkan hubungi tim IT.</string>
+    <string name="validasi_kode">Validasi Kode</string>
+    <string name="kirim_data">Kirim Data</string>
+    <string name="arahkan_kamera_nke_kode_qr_gerai">Arahkan kamera\nke kode QR Gerai</string>
+    <string name="anda_akan_melakukan_npencatatan_di_gerai_pejuang">Anda akan melakukan\npencatatan di Gerai Pejuang ?</string>
+    <string name="lanjutkan">Lanjutkan</string>
+    <string name="gerai">Gerai</string>
+    <string name="next">Next</string>
+    <string name="tanggal">Tanggal</string>
+    <string name="lihat_data">Lihat Data</string>
+    <string name="foto_pendukung">Foto pendukung</string>
+    <string name="ambil_foto">Ambil Foto</string>
+    <string name="lanjutkan_task">Lanjutkan ke task berikutnya ?</string>
+    <string name="ya">Ya</string>
+    <string name="input_lagi">Input Lagi</string>
+    <string name="preference_login">LOGIN</string>
+    <string name="preference_wa">WA</string>
+    <string name="preference_id_key">key_id</string>
+
+    <string name="downloading">Downloading...</string>
+    <string name="title_file_download">APK is downloading</string>
+    <string name="storage_access_required">Storage access is required to downloading the file.</string>
+    <string name="storage_permission_denied">Storage permission request was denied.</string>
+    <string name="ok">OK</string>
+
+    <string name="logout">Logout</string>
+    <string name="versi_app">Versi App</string>
+    <string name="hapus_data">Hapus data?</string>
+    <string name="batal">Batal</string>
+    <string name="hapus_data1">Hapus Data</string>
+    <string name="pastikan_data">Pastikan data sudah dikirim semua, karena sistem akan menghapus data secara keseluruhan</string>
+    <string name="lanjut">Lanjut</string>
+    <string name="warning_sign">warning sign</string>
+    <string name="anda_kembali">Anda akan kembali ke daftar kategori?</string>
+    <string name="selesai">Selesai</string>
+    <string name="jika_anda_kembali">jika Anda kembali ke halaman dashboard, maka data kunjungan Anda tidak akan tersimpan</string>
+    <string name="bantuan">Bantuan?</string>
+    <string name="informasi">Informasi</string>
+    <string name="kirim">Kirim</string>
+    <string name="lanjutkan_data">Lanjutkan data sebelumnya?</string>
+    <string name="kunjungan">Kunjungan</string>
+    <string name="temuan">Temuan</string>
+    <string name="foto_zoom">foto zoom</string>
+    <string name="pilih_video">Pilih Video</string>
+    <string name="video_pendukung">Video pendukung</string>
+</resources>
