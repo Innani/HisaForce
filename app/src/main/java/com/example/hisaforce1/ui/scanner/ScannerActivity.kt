@@ -658,8 +658,8 @@ class ScannerActivity : AppCompatActivity() {
             getString(com.example.hisaforce1.R.string.preference_login), Context.MODE_PRIVATE
         )
 
-        val maksJarak = sharedPref.getInt("limit", 0)?.toFloat() ?: 0F
-//        val maksJarak = 0
+//        val maksJarak = sharedPref.getInt("limit", 0)?.toFloat() ?: 0F
+        val maksJarak = 0
 
         if (maksJarak.toInt() == 0) {
             jarakOk = true

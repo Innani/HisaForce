@@ -339,8 +339,8 @@ class TaskActivity : AppCompatActivity() {
             showTanggal(false)
         }
         if (task.isFoto) {
-            showFoto(true)
-//            showVideo(true)
+//            showFoto(true)
+            showVideo(true)
         } else {
             showFoto(false)
         }
