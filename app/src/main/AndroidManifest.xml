@@ -65,7 +65,7 @@
 
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="com.innaniyu.hisaforce.fileprovider"
+            android:authorities="com.example.hisaforce1.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
