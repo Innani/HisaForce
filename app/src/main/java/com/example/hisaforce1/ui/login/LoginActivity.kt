@@ -10,6 +10,7 @@ import android.os.Build.VERSION
 import android.os.Build.VERSION_CODES
 import android.os.Bundle
 import android.provider.Settings
+import android.util.Log
 import android.util.Patterns
 import android.widget.Button
 import android.widget.TextView
@@ -31,6 +32,10 @@ import com.example.hisaforce1.databinding.ActivityLoginBinding
 import com.example.hisaforce1.ui.otp.OtpActivity
 import com.example.hisaforce1.viewmodel.OtpViewModelFactory
 import com.example.hisaforce1.vo.Status
+import com.google.android.gms.auth.api.signin.GoogleSignInAccount
+import com.google.android.gms.auth.api.signin.GoogleSignInOptions
+import com.google.android.gms.common.api.ApiException
+import com.google.android.gms.tasks.Task
 import java.util.regex.Pattern
 
 
@@ -52,6 +57,7 @@ class LoginActivity : AppCompatActivity() {
     private var deviceBrand: String = ""
     private var deviceRelease: String = ""
     private var deviceSdk: String = ""
+    private var deviceEmail: String = ""
 
     private val REQUIRED_PERMISSIONS =
         arrayOf(Manifest.permission.GET_ACCOUNTS)
@@ -139,6 +145,7 @@ class LoginActivity : AppCompatActivity() {
         deviceBrand = android.os.Build.BRAND
         deviceRelease = android.os.Build.VERSION.RELEASE
         deviceSdk = "" + android.os.Build.VERSION.SDK_INT
+
 
         otpRequestPhone = OtpRequestPhone()
 
